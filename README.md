@@ -4,7 +4,7 @@
 
 <br/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=39D353&center=true&vCenter=true&width=700&lines=2%C3%97+Hackathon+Winner+%F0%9F%8F%86+(DAWN+Blockchain);Full-Stack+%26+Blockchain+Developer+%F0%9F%92%BB%E2%9B%93%EF%B8%8F;Automation-Driven+System+Builder+%E2%9A%99%EF%B8%8F;KJSIT+'27+%F0%9F%8E%93)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=39D353&center=true&vCenter=true&width=700&lines=4%C3%97+Hackathon+Winner+%F0%9F%8F%86+(DAWN+Blockchain);Full-Stack+%26+Blockchain+Developer+%F0%9F%92%BB%E2%9B%93%EF%B8%8F;Automation-Driven+System+Builder+%E2%9A%99%EF%B8%8F;KJSIT+'27+%F0%9F%8E%93)](https://git.io/typing-svg)
 
 <br/>
 
